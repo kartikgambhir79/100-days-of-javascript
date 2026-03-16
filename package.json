@@ -1,0 +1,23 @@
+{
+  "name": "100-days-of-javascript",
+  "version": "1.0.0",
+  "description": "js in 100 days",
+  "main": "comments.js",
+  "scripts": {
+    "start": "nodemon dataTypes.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kartikgambhir79/100-days-of-javascript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kartikgambhir79/100-days-of-javascript/issues"
+  },
+  "homepage": "https://github.com/kartikgambhir79/100-days-of-javascript#readme",
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
